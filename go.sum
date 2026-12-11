@@ -1,0 +1,4 @@
+github.com/gorilla/websocket v1.5.3 h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aNNg=
+github.com/gorilla/websocket v1.5.3/go.mod h1:YR8l580nyteQvAITg2hZ9XVh4b55+EU/adAjf1fMHhE=
+github.com/hivehelsinki/hive-arena v0.0.0-20261120152304-73e7721e8718 h1:9QmOwIpeqWaKs3cKaWtRmj0LHcWlaRAXL9y3utxx2i0=
+github.com/hivehelsinki/hive-arena v0.0.0-20261120152304-73e7721e8718/go.mod h1:QZGMEj8tvIO9+0D+bbIfmbf5u15ZIFH7ofl54PqZEW4=
